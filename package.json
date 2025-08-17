@@ -1,0 +1,9 @@
+{
+    "author": "milton ganesh",
+    "name": "packmiltonex6",
+    "version": "0.1.1",
+    "main": "arithmetic",
+    "engines": {
+        "node": "*"
+    }
+}
